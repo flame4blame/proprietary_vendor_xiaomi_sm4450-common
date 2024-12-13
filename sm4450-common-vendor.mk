@@ -397,9 +397,6 @@ PRODUCT_PACKAGES += \
     libgpt \
     libgpudataproducer \
     libgsl \
-    libhdcp1prov \
-    libhdcp2p2prov \
-    libhdcpsrm \
     libhdr_tm \
     libidl \
     libintervmipc \
@@ -453,7 +450,6 @@ PRODUCT_PACKAGES += \
     libminkdescriptor \
     libminksocket_vendor \
     libmisight \
-    libmm-hdcpmgr \
     libmmosal_vendor \
     libmmrtpdecoder_vendor \
     libmmrtpencoder_vendor \
@@ -905,8 +901,6 @@ PRODUCT_PACKAGES += \
     dspservice \
     edgnss-daemon \
     engine-service \
-    hdcp1prov \
-    hdcp2p2prov \
     android.hardware.bluetooth@aidl-service-qti \
     android.hardware.gatekeeper-service-qti \
     android.hardware.gnss-aidl-service-qti \
