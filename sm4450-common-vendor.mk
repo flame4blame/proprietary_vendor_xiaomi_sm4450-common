@@ -406,7 +406,6 @@ PRODUCT_PACKAGES += \
     libkcl \
     libkernelmanager \
     libkeymasterdeviceutils \
-    libkeymasterprovision \
     libkeymasterutils \
     liblbs_core \
     liblearningmodule \
@@ -556,7 +555,6 @@ PRODUCT_PACKAGES += \
     libqti-util \
     libqti-utils \
     libqtigefar \
-    libqtikeymaster4 \
     libqtikeymint \
     libqwes \
     librcc \
@@ -592,7 +590,6 @@ PRODUCT_PACKAGES += \
     libsnsapi \
     libsnsdiaglog \
     libsoc_helper \
-    libspcom \
     libspl \
     libssc \
     libssc_default_listener \
@@ -904,7 +901,6 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth@aidl-service-qti \
     android.hardware.gatekeeper-service-qti \
     android.hardware.gnss-aidl-service-qti \
-    android.hardware.keymaster@4.0-service-qti \
     android.hardware.security.keymint-service-qti \
     qcrilNrd \
     vendor.qti.hardware.alarm-service \
