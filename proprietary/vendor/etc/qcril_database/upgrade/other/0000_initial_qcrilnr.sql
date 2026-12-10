@@ -161,6 +161,7 @@ INSERT INTO qcril_emergency_source_mcc_table VALUES('426','991','','');
 INSERT INTO qcril_emergency_source_mcc_table VALUES('426','992','','');
 INSERT INTO qcril_emergency_source_mcc_table VALUES('426','993','','');
 INSERT INTO qcril_emergency_source_mcc_table VALUES('426','994','','');
+INSERT INTO qcril_emergency_source_mcc_table VALUES('426','995','','');
 INSERT INTO qcril_emergency_source_mcc_table VALUES('426','996','','');
 INSERT INTO qcril_emergency_source_mcc_table VALUES('420','112','','');
 INSERT INTO qcril_emergency_source_mcc_table VALUES('420','911','','');
@@ -1090,6 +1091,7 @@ INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','02','995','
 INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','02','996','','full');
 INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','02','997','','full');
 INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','02','998','','full');
+INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','02','999','','full');
 INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','04','991','','full');
 INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','04','992','','full');
 INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','04','993','','full');
@@ -1098,6 +1100,7 @@ INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','04','995','
 INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','04','996','','full');
 INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','04','997','','full');
 INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','04','998','','full');
+INSERT INTO qcril_emergency_source_voice_mcc_mnc_table VALUES('426','04','999','','full');
 
 DROP TABLE IF EXISTS qcril_properties_table;
 CREATE TABLE qcril_properties_table (property TEXT,value TEXT, PRIMARY KEY(property));
