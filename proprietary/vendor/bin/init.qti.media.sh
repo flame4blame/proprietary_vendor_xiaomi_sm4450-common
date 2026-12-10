@@ -109,9 +109,7 @@ case "$target" in
         case "$soc_hwid" in
             568|602|581|582)
                 setprop vendor.media.target_variant "_ravelin"
-                if [ $build_codename -le "16" ]; then
-                    setprop vendor.netflix.bsp_rev "Q4450-37037-1"
-                fi
+                setprop vendor.netflix.bsp_rev "Q4450-37037-1"
                 ;;
             *)
                 setprop vendor.media.target_variant "_parrot_v2"
