@@ -1,11 +1,11 @@
 #==============================================================================
-#       vendor.wlan.lowirpcd.rc
-#  Copyright (c) 2021 Qualcomm Technologies, Inc.
+#       vendor.qti.syshealthmon-service.rc
+#
+#  Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
 #  All Rights Reserved.
 #  Confidential and Proprietary - Qualcomm Technologies, Inc.
 #===============================================================================
-service vendor.lowi /vendor/bin/lowirpcd
-    class core
+service syshealthmon-service /vendor/bin/vendor.qti.syshealthmon-service
+    class hal
     user system
-    group system wakelock
-    capabilities BLOCK_SUSPEND
+    group system

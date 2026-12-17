@@ -112,7 +112,7 @@ case "$target" in
                 if [ $build_codename -le "16" ]; then
                     setprop vendor.netflix.bsp_rev "Q4450-37037-1"
                 fi
-		;;
+                ;;
             *)
                 setprop vendor.media.target_variant "_parrot_v2"
                 sku_ver=`cat /sys/devices/platform/soc/aa00000.qcom,vidc/sku_version` 2> /dev/null
@@ -122,10 +122,6 @@ case "$target" in
                     setprop vendor.media.target_variant "_parrot_v1"
                 elif [ $sku_ver -eq 4 ]; then
                     setprop vendor.media.target_variant "_parrot_v3"
-                fi
-
-                if [ $build_codename -le "15" ]; then
-                    setprop vendor.netflix.bsp_rev "Q6450-36256-1"
                 fi
                 ;;
         esac

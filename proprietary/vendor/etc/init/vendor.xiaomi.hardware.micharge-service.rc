@@ -20,6 +20,7 @@ on property:dev.bootcomplete=1
     chown system system /sys/class/power_supply/battery/calc_rvalue
     chown system system /sys/class/power_supply/bms/device/ui_soh
     chown system system /sys/class/power_supply/wireless/wireless_chip_fw
+    chown system system /sys/class/power_supply/battery/clear_cycle
     chown system system /sys/class/qcom-battery/ui_soh
     chown system system /sys/class/qcom-battery/ui_slave_soh
     chown system system /sys/class/qcom-battery/reverse_chg_mode
@@ -100,9 +101,11 @@ on property:dev.bootcomplete=1
     chown system system /sys/class/qcom-battery/fg1_cycle
     chown system system /sys/class/qcom-battery/fg2_cycle
     chown system system /sys/class/qcom-battery/charger_partition_poweroffmode
+    chown system system /sys/class/qcom-battery/charger_partition_mishow
     chown system system /sys/class/qcom-battery/reverse_quick_charge
     chown system system /sys/class/qcom-battery/manufacturing_date
     chown system system /sys/class/qcom-battery/first_usage_date
+    chown system system /sys/class/qcom-battery/clear_cycle
 
     chmod 0660 /sys/class/power_supply/battery/input_suspend
     chmod 0660 /sys/class/power_supply/battery/smart_batt
@@ -113,6 +116,7 @@ on property:dev.bootcomplete=1
     chmod 0660 /sys/class/power_supply/battery/lpd_update_en
     chmod 0660 /sys/class/power_supply/battery/smart_chg
     chmod 0440 /sys/class/power_supply/battery/charge_full_design
+    chmod 0660 /sys/class/power_supply/battery/clear_cycle
     chmod 0660 /sys/class/power_supply/bms/device/ui_soh
     chmod 0440 /sys/class/power_supply/bms/rsoc
     chmod 0440 /sys/class/power_supply/battery/soh_sn
@@ -196,8 +200,10 @@ on property:dev.bootcomplete=1
     chmod 0440 /sys/class/qcom-battery/fg1_rsoc
     chmod 0440 /sys/class/qcom-battery/fg2_rsoc
     chmod 0660 /sys/class/qcom-battery/charger_partition_poweroffmode
+    chmod 0660 /sys/class/qcom-battery/charger_partition_mishow
     chmod 0660 /sys/class/qcom-battery/manufacturing_date
     chmod 0660 /sys/class/qcom-battery/first_usage_date
+    chmod 0660 /sys/class/qcom-battery/clear_cycle
 
 service micharge-hal /vendor/bin/hw/vendor.xiaomi.hardware.micharge-service
     interface aidl vendor.xiaomi.hardware.micharge.IMiCharge/default
