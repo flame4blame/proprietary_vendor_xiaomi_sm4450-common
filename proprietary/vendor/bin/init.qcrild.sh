@@ -33,8 +33,34 @@
 baseband=`getprop ro.baseband`
 sgltecsfb=`getprop persist.vendor.radio.sglte_csfb`
 
+# Handle multi SIM config changes.
+if [ "$#" -eq 0 ]; then
+    rild1_status=`getprop init.svc.vendor.qcrild`
+    rild2_status=`getprop init.svc.vendor.qcrild2`
+    multisim=`getprop persist.radio.multisim.config`
+    # Handle config chnages only if the multi sim config and rild status are not aligned
+    if ( [ "$multisim" = "dsds" ] || [ "$multisim" = "DSDS" ] ) && ( [ "$rild1_status" = "running" ] ) && ( [ "$rild2_status" = "running" ] ); then
+        exit 0
+    fi
+    if ( [ "$multisim" = "ssss" ] || [ "$multisim" = "SSSS" ] ) && ( [ "$rild1_status" = "running" ] ) && ( [ "$rild2_status" != "running" ] ); then
+        exit 0
+    fi
+    isnoril=`getprop ro.vendor.radio.noril`
+    if [ "$isnoril" != yes ]; then
+        stop vendor.qcrild
+        stop vendor.qcrild2
+        start vendor.qcrild
+        if [ "$multisim" = "dsds" ] || [ "$multisim" = "DSDS" ]; then
+            start vendor.qcrild2
+        fi
+    fi
+    exit 0
+fi
+
+# During boot, based on the baseband type stop the RILD
 case "$baseband" in
     "apq" | "sda" | "qcs" )
+    setprop ro.vendor.radio.noril yes
     stop vendor.qcrild
     stop vendor.qcrild2
     stop vendor.qcrild3
@@ -61,17 +87,6 @@ case "$baseband" in
     fi
 
     if [ "$qspamodemvalue" = "enabled" ]; then
-        start vendor.qcrild
-
-        multisim=`getprop persist.radio.multisim.config`
-
-        if [ "$multisim" = "dsds" ] || [ "$multisim" = "dsda" ]; then
-            start vendor.qcrild2
-        elif [ "$multisim" = "tsts" ]; then
-            start vendor.qcrild2
-            start vendor.qcrild3
-        fi
-
         case "$baseband" in
             "svlte2a" | "csfb")
               start qmiproxy

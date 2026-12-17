@@ -5,6 +5,10 @@ on fs
     chown system system /sys/class/thermal/thermal_message/temp_state
     chown system system /sys/class/thermal/thermal_message/boost
     chmod 0664 /sys/class/thermal/thermal_message/boost
+    chmod 0664 /sys/class/power_debug/temp_aware
+    chown system system /sys/class/power_debug/temp_aware
+    chmod 0664 /sys/class/qcom-battery/revchg_bcl
+    chown system system /sys/class/qcom-battery/revchg_bcl
 
 on post-fs-data
     mkdir /data/vendor/thermal 0771 root system

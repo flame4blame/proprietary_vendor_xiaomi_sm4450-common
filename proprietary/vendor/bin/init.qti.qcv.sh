@@ -23,7 +23,8 @@ elif [ "$soc_id" -eq 655 ] || [ "$soc_id" -eq 681 ] || [ "$soc_id" -eq 694 ]; th
     setprop ro.vendor.qti.soc_name tuna
     setprop ro.vendor.qti.soc_model $chip_id
     setprop ro.vendor.media_performance_class 35
-elif [ "$soc_id" -eq 659 ] || [ "$soc_id" -eq 686 ]; then
+elif [ "$soc_id" -eq 659 ] || [ "$soc_id" -eq 686 ] || [ "$soc_id" -eq 720 ] ||
+     [ "$soc_id" -eq 721 ] || [ "$soc_id" -eq 731 ] || [ "$soc_id" -eq 732 ]; then
     setprop ro.vendor.qti.soc_name kera
     setprop ro.vendor.qti.soc_model $chip_id
 elif [ "$soc_id" -eq 507 ] || [ "$soc_id" -eq 565 ]; then
