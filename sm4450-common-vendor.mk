@@ -293,9 +293,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-aidl-impl-qti \
     audio.bluetooth_qti.default \
     libEseUtils \
-    libaudiocorehal.default \
-    libaudiocorehal.qti \
-    libaudioeffecthal.qti \
     libqtigatekeeper \
     mbedtls_qti \
     vendor.qti.hardware.alarm-impl \
@@ -342,11 +339,9 @@ PRODUCT_PACKAGES += \
     libaodoptfeature \
     libapengine \
     libappclassifier \
-    libar-pal \
     libaudio_log_utils \
     libaudiocloudctrl \
-    libaudioplatformconverter.qti \
-    libaudioserviceexampleimpl \
+    libaudioserviceexampleimpl_vendor \
     libbase64 \
     libbatching \
     libbluetooth_audio_session_aidl_qti \
